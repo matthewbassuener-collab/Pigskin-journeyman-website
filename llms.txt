@@ -71,12 +71,12 @@ Rates are dynamic and change by date, season, and local events (Packers home gam
 
 Each house has its own page with photos, amenities, availability, and direct booking:
 
-- Lombardi House: https://www.pigskinjourneyman.com/property/651905311229084511/former-qbs-pad-hot-tub-arcade-fire-pit-walk-to-lambeau/
-- Rockne House: https://www.pigskinjourneyman.com/property/651905314068628400/cbs-featured-huge-hot-tubcinemafirepit/
-- Rockne 2.0: https://www.pigskinjourneyman.com/property/651905291016733315/finnish-sauna-jumbotron-bar-gym-near-nd/
-- Rockne Compound: https://www.pigskinjourneyman.com/property/651905307693286144/35-guest-luxury-estate-hot-tub-sauna-near-nd/
-- Snubs House: https://www.pigskinjourneyman.com/property/651905287963279935/live-the-game-pool-cinema-gym-jersey-wall/
-- GOAT House: https://www.pigskinjourneyman.com/property/669362876611299515/goat-house-sports-retreat-indoor-bball/
+- Lombardi House: https://www.pigskinjourneyman.com/lombardi/
+- Rockne House: https://www.pigskinjourneyman.com/rockne/
+- Rockne 2.0: https://www.pigskinjourneyman.com/rockne-2/
+- Rockne Compound: https://www.pigskinjourneyman.com/rockne-compound/
+- Snubs House: https://www.pigskinjourneyman.com/snubs/
+- GOAT House: https://www.pigskinjourneyman.com/goat-house/
 
 ## What Makes These Different
 

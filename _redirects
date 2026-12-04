@@ -1,2 +1,22 @@
-/the-lombardi-house-orp5b5a018x /property/651905311229084511/former-qbs-pad-hot-tub-arcade-fire-pit-walk-to-lambeau 301
-/* /index.html 200
+# Old numeric property URLs -> clean property URLs
+
+/property/651905311229084511/former-qbs-pad-hot-tub-arcade-fire-pit-walk-to-lambeau/ /lombardi/ 301
+/property/651905311229084511/former-qbs-pad-hot-tub-arcade-fire-pit-walk-to-lambeau /lombardi/ 301
+/property/651905314068628400/cbs-featured-huge-hot-tubcinemafirepit/ /rockne/ 301
+/property/651905314068628400/cbs-featured-huge-hot-tubcinemafirepit /rockne/ 301
+/property/651905291016733315/finnish-sauna-jumbotron-bar-gym-near-nd/ /rockne-2/ 301
+/property/651905291016733315/finnish-sauna-jumbotron-bar-gym-near-nd /rockne-2/ 301
+/property/651905307693286144/35-guest-luxury-estate-hot-tub-sauna-near-nd/ /rockne-compound/ 301
+/property/651905307693286144/35-guest-luxury-estate-hot-tub-sauna-near-nd /rockne-compound/ 301
+/property/651905287963279935/live-the-game-pool-cinema-gym-jersey-wall/ /snubs/ 301
+/property/651905287963279935/live-the-game-pool-cinema-gym-jersey-wall /snubs/ 301
+/property/669362876611299515/goat-house-sports-retreat-indoor-bball/ /goat-house/ 301
+/property/669362876611299515/goat-house-sports-retreat-indoor-bball /goat-house/ 301
+
+# Fallback for any other path under the old numeric listing IDs
+/property/651905311229084511/* /lombardi/ 301
+/property/651905314068628400/* /rockne/ 301
+/property/651905291016733315/* /rockne-2/ 301
+/property/651905307693286144/* /rockne-compound/ 301
+/property/651905287963279935/* /snubs/ 301
+/property/669362876611299515/* /goat-house/ 301
