@@ -36,6 +36,26 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://www.pigskinjourneyman.com/where-to-stay-notre-dame-game-weekend/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.pigskinjourneyman.com/where-to-stay-near-lambeau-field/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.pigskinjourneyman.com/where-to-stay-pro-football-hall-of-fame/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.pigskinjourneyman.com/2027-game-weekends/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://www.pigskinjourneyman.com/book</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
