@@ -95,7 +95,7 @@
     .stat{padding:14px 8px;text-align:center;border-right:1px solid var(--line)}.stat:last-child{border:0}.stat b{font:24px "Graduate",serif;display:block}.stat span{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.09em;font-weight:700}
     .amenities{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 28px}.amenities span{border:1px solid var(--line);padding:7px 10px;font-size:14px;font-weight:700;background:var(--surface)}
     .signature{border-left:5px solid var(--gold);padding:3px 0 3px 18px;margin:22px 0;font-size:18px}.signature strong{display:block;font-family:"Graduate",serif;font-size:17px;margin-bottom:4px}
-    .gallery{display:grid;grid-template-columns:1.35fr .65fr;grid-template-rows:230px 230px;gap:8px}.gallery img{height:100%;object-fit:cover}.gallery img:first-child{grid-row:1/3}.gallery img:last-child{grid-column:2}
+    .gallery{display:grid;grid-template-columns:1.35fr .65fr;grid-template-rows:230px 230px;gap:8px}.gallery img{height:100%;object-fit:cover}.gallery[data-gallery]{cursor:pointer}.gallery img:first-child{grid-row:1/3}.gallery img:last-child{grid-column:2}
     .availability{margin-top:44px;background:var(--forest-deep);color:#fff;padding:30px 34px;border-top:5px solid var(--gold)}
     .availability h3{font-size:25px;margin-bottom:6px}.availability p{margin:0;color:#d9e0dc}.booking-entry{margin-top:30px;padding-top:28px;border-top:1px solid rgba(255,255,255,.22)}.ownerrez-widget{margin-top:18px;background:#fff;color:#111;min-height:220px;padding:8px;overflow:hidden}.ownerrez-widget iframe{display:block;width:100%!important;max-width:100%;border:0}
     .compound .property-top{grid-template-columns:.86fr 1.14fr}.compound .gallery{grid-template-columns:1.05fr .9fr .9fr}.compound .gallery img:first-child{grid-row:1/3}.compound .gallery img:last-child{grid-column:auto}.compound .gallery img:nth-child(4){grid-column:2/4}
@@ -235,7 +235,7 @@
   <main id="main">
     <p class="crumb"><a href="https://www.pigskinjourneyman.com/">&larr; View all houses</a></p>
 <section class="property" id="goat">
-      <div class="property-inner"><div class="property-top"><div><img src="/badges/goat.webp" alt="Pigskin Journeyman GOAT House badge, established 2026" class="property-badge" loading="lazy"><p class="property-kicker">Jim Thorpe, Pennsylvania</p><h1>PIGSKIN JOURNEYMAN GOAT HOUSE</h1><p class="address">Jim Thorpe, Pennsylvania</p><p class="property-lead">A museum-quality tribute to Jim Thorpe’s legendary life, paired with the kind of indoor playground that can carry an entire weekend.</p><div class="stats"><div class="stat"><b>5</b><span>Bedrooms</span></div><div class="stat"><b>11</b><span>Beds</span></div><div class="stat"><b>4</b><span>Baths</span></div><div class="stat"><b>14</b><span>Guests</span></div></div><div class="amenities"><span>Indoor basketball court</span><span>135-inch cinema</span><span>8-person hot tub</span><span>12-foot barrel sauna</span><span>Pro gym</span></div><div class="signature"><strong>THE SIGNATURE PLAY</strong>Every room tells a chapter of Jim Thorpe’s life. Play on the indoor court, take the Olympic podium photo, then settle in for cinema night.</div></div><div class="gallery-wrap"><div class="gallery"><img src="/photos/optimized/goat-1.webp" alt="Pigskin Journeyman GOAT House indoor gym with basketball hoop" loading="lazy" decoding="async"><img src="/photos/optimized/goat-2.webp" alt="Pigskin Journeyman GOAT House outdoor hot tub" loading="lazy" decoding="async"><img src="/photos/optimized/goat-3.webp" alt="Pigskin Journeyman GOAT House fire pit with Adirondack chairs" loading="lazy" decoding="async"></div></div></div><div class="full-desc"><h3>ABOUT PIGSKIN JOURNEYMAN GOAT HOUSE</h3><button class="learn-more-btn" onclick="var c=this.nextElementSibling;c.classList.toggle('expanded');this.textContent=c.classList.contains('expanded')?'Show less':'Learn more';">Learn more</button><div class="full-desc-content"><p>Welcome to the Pigskin Journeyman GOAT House, a stay entirely themed around the Greatest Athlete of All Time, Jim Thorpe. Every room is a museum-quality tribute to a different chapter of his legendary life, from the Olympics and college football to his Native American heritage.</p><p>The ultimate indoor playground: a private cinema with a 135-inch screen and theater-grade sound, an indoor basketball court with an adjustable dunkable rim, a pro gym with full, heavy-duty equipment, and game rooms with a dedicated poker and board game room, PS5 lounge, Pop-A-Shot, and foosball.</p><p>Backyard oasis: an 8-person hot tub and a custom 12-foot barrel sauna with a changing room, plus outdoor dining with a Blackstone griddle, a fire pit, and lounge seating.</p><p>The house has 5 bedrooms with 4 baths and sleeps 14. Your stay includes 10 community badges for Bear Creek Lakes HOA amenities, the Olympic-sized pool, private lake, sandy beach, and sport courts. A golf cart is available as an add-on for getting around the community. Please note the house is in the Poconos town of Jim Thorpe, named for the man himself.</p></div></div>
+      <div class="property-inner"><div class="property-top"><div><img src="/badges/goat.webp" alt="Pigskin Journeyman GOAT House badge, established 2026" class="property-badge" loading="lazy"><p class="property-kicker">Jim Thorpe, Pennsylvania</p><h1>PIGSKIN JOURNEYMAN GOAT HOUSE</h1><p class="address">Jim Thorpe, Pennsylvania</p><p class="property-lead">A museum-quality tribute to Jim Thorpe’s legendary life, paired with the kind of indoor playground that can carry an entire weekend.</p><div class="stats"><div class="stat"><b>5</b><span>Bedrooms</span></div><div class="stat"><b>11</b><span>Beds</span></div><div class="stat"><b>4</b><span>Baths</span></div><div class="stat"><b>14</b><span>Guests</span></div></div><div class="amenities"><span>Indoor basketball court</span><span>135-inch cinema</span><span>8-person hot tub</span><span>12-foot barrel sauna</span><span>Pro gym</span></div><div class="signature"><strong>THE SIGNATURE PLAY</strong>Every room tells a chapter of Jim Thorpe’s life. Play on the indoor court, take the Olympic podium photo, then settle in for cinema night.</div></div><div class="gallery-wrap"><div class="gallery" data-gallery="goat" role="button" tabindex="0" aria-label="Open GOAT House photo gallery"><img src="/photos/optimized/goat-1.webp" alt="Pigskin Journeyman GOAT House indoor gym with basketball hoop" loading="lazy" decoding="async"><img src="/photos/optimized/goat-2.webp" alt="Pigskin Journeyman GOAT House outdoor hot tub" loading="lazy" decoding="async"><img src="/photos/optimized/goat-3.webp" alt="Pigskin Journeyman GOAT House fire pit with Adirondack chairs" loading="lazy" decoding="async"></div><span class="photo-count">52 photos</span><button class="view-all" data-open-gallery="goat" type="button">View all photos →</button></div></div><div class="full-desc"><h3>ABOUT PIGSKIN JOURNEYMAN GOAT HOUSE</h3><button class="learn-more-btn" onclick="var c=this.nextElementSibling;c.classList.toggle('expanded');this.textContent=c.classList.contains('expanded')?'Show less':'Learn more';">Learn more</button><div class="full-desc-content"><p>Welcome to the Pigskin Journeyman GOAT House, a stay entirely themed around the Greatest Athlete of All Time, Jim Thorpe. Every room is a museum-quality tribute to a different chapter of his legendary life, from the Olympics and college football to his Native American heritage.</p><p>The ultimate indoor playground: a private cinema with a 135-inch screen and theater-grade sound, an indoor basketball court with an adjustable dunkable rim, a pro gym with full, heavy-duty equipment, and game rooms with a dedicated poker and board game room, PS5 lounge, Pop-A-Shot, and foosball.</p><p>Backyard oasis: an 8-person hot tub and a custom 12-foot barrel sauna with a changing room, plus outdoor dining with a Blackstone griddle, a fire pit, and lounge seating.</p><p>The house has 5 bedrooms with 4 baths and sleeps 14. Your stay includes 10 community badges for Bear Creek Lakes HOA amenities, the Olympic-sized pool, private lake, sandy beach, and sport courts. A golf cart is available as an add-on for getting around the community. Please note the house is in the Poconos town of Jim Thorpe, named for the man himself.</p></div></div>
         <div class="floorplan"><h3>FLOOR PLAN</h3><p>See the layout before you book: bedrooms, baths, and where everyone sleeps.</p><img src="/floorplans/goat.webp" alt="Pigskin Journeyman GOAT House floor plan" loading="lazy" decoding="async"></div>
         <div class="availability"><div><h3>AVAILABILITY CALENDAR</h3><p>View live availability, then choose your dates to book direct.</p><div class="ownerrez-widget" data-widgetId="a477e31760564807b33381b2bcc3cf0f" data-propertyId="789891241a1644da8b37f0672849a31a" data-widget-type="Multiple Month Calendar"></div><div class="booking-entry"><button class="booking-toggle" onclick="this.nextElementSibling.classList.toggle('open');this.classList.toggle('open')">BOOK YOUR STAY</button><div class="booking-collapsible"><p>Check availability, book your stay or send an inquiry right here.</p><div class="ownerrez-widget" data-widgetId="8e16bbee188a4ee2b0831f98d58e0279" data-propertyId="789891241a1644da8b37f0672849a31a" data-widget-type="Booking/Inquiry - All Properties - Booking/Inquiry"></div></div></div></div></div>
         <div class="more-houses"><h3>MORE HOUSES</h3><p>More from Pigskin Journeyman: <a href="/lombardi/">Pigskin Journeyman Lombardi House</a> · <a href="/rockne/">Pigskin Journeyman Rockne House</a> · <a href="/rockne-2/">Pigskin Journeyman Rockne 2.0</a> · <a href="/rockne-compound/">Pigskin Journeyman Rockne Compound</a> · <a href="/snubs/">Pigskin Journeyman Hall of Fame Snubs House</a></p></div>
@@ -245,6 +245,14 @@
   </main>
 
 <footer class="footer"><div class="footer-inner"><div><h2>READY FOR YOUR NEXT ROAD GAME?</h2><p>Choose the city. Bring your people. Live the game.</p></div><div><h3>EXPLORE</h3><a href="https://www.pigskinjourneyman.com/#cities">Choose a city</a><a href="https://www.pigskinjourneyman.com/#properties">All houses</a><a href="https://www.pigskinjourneyman.com/#story">Our story</a><a href="https://www.pigskinjourneyman.com/#pricing">Pricing</a><a href="https://www.pigskinjourneyman.com/#faq">FAQ</a></div><div><h3>CONTACT</h3><a href="mailto:admin@pigskinjourneyman.com">admin@pigskinjourneyman.com</a><span>@PigskinJourneyman</span></div></div><div class="legal">Pigskin Journeyman Hall of Fame Snubs House is a parody tribute and is not affiliated with the Pro Football Hall of Fame.</div></footer>
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Property photo gallery">
+    <div class="lb-top"><div class="lb-title" id="lbTitle">Gallery</div><div style="display:flex;gap:8px;align-items:center"><span id="lbCounter" style="font-weight:700;color:#dbe4dd"></span><button class="lb-close" id="lbClose" type="button">Close ×</button></div></div>
+    <div class="lb-main"><button class="lb-nav" id="lbPrev" type="button" aria-label="Previous photo">‹</button><div class="lb-stage"><img loading="lazy" id="lbImg" src="https://uc.orez.io/f/b8040bb1e27449c3bfaab1f016443943" alt="Property photo" decoding="async"></div><button class="lb-nav" id="lbNext" type="button" aria-label="Next photo">›</button></div>
+    <div class="lb-caption" id="lbCaption"></div>
+    <div class="lb-thumbs" id="lbThumbs"></div>
+  </div>
+
+<script src="/galleries.js" defer></script>
   <script type="text/javascript" src="https://app.ownerrez.com/widget.js" defer></script>
   <script>
     (function(){
@@ -253,6 +261,55 @@
   menu.addEventListener('click',function(){var open=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.textContent=open?'\u00d7':'\u2630';});
   links.addEventListener('click',function(e){if(e.target.tagName==='A'){links.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='\u2630';}});
 }());
+    (function(){
+      
+      var lb=document.getElementById('lightbox'), lbImg=document.getElementById('lbImg'), lbTitle=document.getElementById('lbTitle'), lbCaption=document.getElementById('lbCaption'), lbCounter=document.getElementById('lbCounter'), lbThumbs=document.getElementById('lbThumbs');
+      var curKey=null, curIdx=0;
+      function render(){
+        var g=galleries[curKey]; if(!g) return;
+        var p=g.photos[curIdx];
+        lbTitle.textContent=g.title;
+        lbImg.src=p.src; lbImg.alt=p.alt;
+        lbCaption.textContent=p.cap;
+        lbCounter.textContent=(curIdx+1)+" / "+g.photos.length;
+        lbThumbs.innerHTML="";
+        g.photos.forEach(function(ph,i){
+          var b=document.createElement('button'); if(i===curIdx) b.className='active';
+          var im=document.createElement('img'); im.loading='lazy'; im.decoding='async'; im.src=ph.src; im.alt=ph.alt;
+          b.appendChild(im);
+          b.addEventListener('click',function(){curIdx=i; render();});
+          lbThumbs.appendChild(b);
+        });
+      }
+      function openGallery(key, idx){
+        curKey=key; curIdx=idx||0;
+        lb.classList.add('open'); document.body.style.overflow='hidden';
+        render();
+      }
+      function closeGallery(){ lb.classList.remove('open'); document.body.style.overflow=''; }
+      function step(d){ var g=galleries[curKey]; curIdx=(curIdx+d+g.photos.length)%g.photos.length; render(); }
+      document.querySelectorAll('[data-open-gallery]').forEach(function(btn){ btn.addEventListener('click',function(e){ e.stopPropagation(); var k=btn.getAttribute('data-open-gallery'); openGallery(k, k==='compound'?1:0); }); });
+      document.querySelectorAll('[data-gallery]').forEach(function(el){
+        el.addEventListener('click',function(){ var k=el.getAttribute('data-gallery'); openGallery(k, k==='compound'?1:0); });
+        el.addEventListener('keydown',function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); var k=el.getAttribute('data-gallery'); openGallery(k, k==='compound'?1:0); } });
+      });
+      document.getElementById('lbClose').addEventListener('click', closeGallery);
+      document.getElementById('lbPrev').addEventListener('click', function(){ step(-1); });
+      document.getElementById('lbNext').addEventListener('click', function(){ step(1); });
+      lb.addEventListener('click', function(e){ if(e.target===lb) closeGallery(); });
+      document.addEventListener('keydown', function(e){
+        if(!lb.classList.contains('open')) return;
+        if(e.key==='Escape') closeGallery();
+        if(e.key==='ArrowLeft') step(-1);
+        if(e.key==='ArrowRight') step(1);
+      });
+      document.querySelectorAll('[data-scroll-book]').forEach(function(b){
+        b.addEventListener('click',function(){
+          var sec=document.getElementById(b.getAttribute('data-scroll-book'));
+          if(sec){ var w=sec.querySelector('.availability'); if(w) w.scrollIntoView({behavior:'smooth',block:'start'}); }
+        });
+      });
+    }());
   </script>
 </body>
 </html>
